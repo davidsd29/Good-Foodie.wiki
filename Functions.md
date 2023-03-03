@@ -9,7 +9,7 @@ Some features is a combination of multiple functions that send information to ea
 This feature is divided into multiple functions. First, the barcode libary is used to read the barcode of the product. The result of the feature is a barcode number. 
 Of course, it can also happen that the scanner cannot find a barcode or cannot read it. In this case, the user also gets feedback back. The app apologizes and explains the problem to the user.
 
-<!-- FOTO VAN DETAIL PAGINA EN  VAN DE ERROR ALS HET LEEG AAN DE LIHJST WORDT TOE GEVOEGD -->
+<!-- FOTO VAN HOME PAGINA -->
 | Zero state  | Pop-Up |
 |---|---|
 |   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/home-page.jpg" alt="Screenshot of the home page in the app" width="200" height="200"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/error.PNG" alt="Error pop up message" width="200" height="200"/> |
@@ -49,15 +49,13 @@ When a product is scanned and the user is taken to the details page. The user is
 Suppose the user forgot to do it. Does the quantity indication get a red boarder. To alert the user that the index number is still at 0.
 
 
-<!-- FOTO VAN DETAIL PAGINA EN  VAN DE ERROR ALS HET LEEG AAN DE LIHJST WORDT TOE GEVOEGD -->
 | Zero state  | No amount given |
 |---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/detail-page.jpg" alt="Screenshot of the detail page in the app" width="200" height="200"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/error/index-error.PNG" alt="Screenshot of the detail page in the app where there issn't a amount given of the product" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/detail-page.PNG" alt="Screenshot of the detail page in the app" width="200" height="200"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/error/index-error.PNG" alt="Screenshot of the detail page in the app where there issn't a amount given of the product" width="200" height="200"/> |
 
 When the number of a product is given and it is added to the list, the user will see a pop-up that saving the product was successful. 
 At the bottom right of the shopping cart is also an indication of how many items are in the cart.
 
-<!-- FOTO VAN GOED POP-UP EN VAN WINKEL CARRETJE INDICATIE -->
 | Pop-up  | Cart indication |
 |---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/succes.jpg" alt="Image of succes pop-up" width="200" height="200"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/shopping-cart.PNG" alt="Shopping cart indication" width="200" height="200"/> |
+|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/succes.PNG" alt="Image of succes pop-up" width="200" height="200"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/shopping-cart.PNG" alt="Shopping cart indication" width="200" height="200"/> |
