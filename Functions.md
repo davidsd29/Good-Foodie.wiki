@@ -35,12 +35,11 @@ function CreateBarcodeImage(barcode) {
 
 ### Edit products
 
-In progress...
-
+In the app, you can view the details of a product. But it also allows you to change the product information. The ID of the product is grabbed and the information that can be edited is displayed. Here the user can enter and change the appropriate information. The information is fetched and sent with a method POST.
 
 ### Filter product in your groceries
 
-In progress...
+The filter function works if there are items in the list. The filter function allows the user to see the total values of the products. Here you can think of sugars, carbohydrates, salt and protein.  When an item is added, these values are added automatically. This allows me to easily tone it down to the user.
 
 ### Add items to groceries list
 
