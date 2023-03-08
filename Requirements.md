@@ -22,7 +22,7 @@ Based on my requirement list, I go down the tasks. First those things that have 
 |   Product Details |   X	|   	|   	|   	|
 |   Edit products   |   X	|   	|   	|   	|
 |   Styling         |   	|   X	|   	|   	|
-|   Barcode Crad    |   	|   	|   X	|  	    |
+|   Barcode Card    |   	|   	|   X	|  	    |
 |   Add to list     |   	|   X	|   	|   	|
 |   Filter list     |   	|   	|   X	|   	|
 |   User Makes Own List|   	|   	|   	|   X	|
