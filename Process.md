@@ -6,7 +6,7 @@ Before I had figured out how I was going to build my web application. I first st
 
 | Albert Heijn | JD | Open Food Facts |
 |---|---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/inspiration/albert.jpg" alt="Screenshot of the Albert heijn app"/> |   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/inspiration/jd.jpg" alt="Screenshot of the JD app"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/inspiration/off.jpg" alt="Screenshot of the Open Food factss app"/> |
+|   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/inspiration/albert.jpg" alt="Screenshot of the Albert heijn app"/> |   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/inspiration/jd.jpg" alt="Screenshot of the JD app"/>   |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/inspiration/off.jpg" alt="Screenshot of the Open Food factss app"/> |
 
 Based on the chosen case, I started thinking about what all I wanted in me app so I could finish my design further. From this I made a requirement list which you can find in the requirement page.
 After having that defined for myself and also coming up with a user story for me case, I knew exactly what I wanted. Here I started at a with a Low-fi sketch which I took to a High-fi design.
@@ -15,11 +15,11 @@ After having that defined for myself and also coming up with a user story for me
 
 | Sketch 1  | Sketch 2 |
 |---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/design/sketch1.jpg" alt="First sketch of the  Goodie-Foodie app"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/design/sketch2.jpg" alt="Second sketch of the  Goodie-Foodie app"/> |
+|   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/design/sketch1.jpg" alt="First sketch of the  Good-Foodie app"/>   |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/design/sketch2.jpg" alt="Second sketch of the  Good-Foodie app"/> |
 
 ### High-fi
 
-<img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/design/app-design.PNG" alt="Goodie-Foodie basic app design"/>
+<img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/design/app-design.PNG" alt="Good-Foodie basic app design"/>
 
 
 ## Step two
@@ -28,7 +28,7 @@ After I made my design I started programming the pages based on the styles of my
 
 | Welcome screen | Home screen | List screen  | Shopping card screen  |
 |---|---|---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/screen/welome.PNG" alt="Welcome screen Goodie-Foodie"/> |   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/screen/home.PNG" alt="Home screen Goodie-Foodie"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/screen/list.PNG" alt="List screen Goodie-Foodie"/> |    <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/wireflow/shopping-card.PNG" alt="Shopping card screen"/> |
+|   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/screen/welome.PNG" alt="Welcome screen Good-Foodie"/> |   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/screen/home.PNG" alt="Home screen Good-Foodie"/>   |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/screen/list.PNG" alt="List screen Good-Foodie"/> |    <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/wireflow/shopping-card.PNG" alt="Shopping card screen"/> |
 
 
 ## Step three
@@ -103,7 +103,7 @@ When the user first uses the application, the user has no items or shopping card
 
 | Empty state list | Empty state shopping card |
 |---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/screen/list.PNG" alt="Empty state grocerie list" />   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/screen/shopping-card.PNG" alt="Empty state shopping card" /> |
+|   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/screen/list.PNG" alt="Empty state grocerie list" />   |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/screen/shopping-card.PNG" alt="Empty state shopping card" /> |
 
 ### Shopping card
 
@@ -190,7 +190,7 @@ While creating, I kept noticing little things and wanted to improve the app and 
 
 | Welcome pop-up | Camera pop-up | Loading pop-up  | Succes pop-up  |  Error pop-up  |
 |---|---|---|---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/welcome.PNG" alt="Welcome pop-up"/> |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/camera.PNG" alt="Camera pop-up"/>   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/loading.PNG" alt="Loading pop-up"/> |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/succes.PNG" alt="Succes pop-up"/> |   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/popup/error.PNG" alt="Error pop-up"/> |
+|   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/popup/welcome.PNG" alt="Welcome pop-up"/> |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/popup/camera.PNG" alt="Camera pop-up"/>   |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/popup/loading.PNG" alt="Loading pop-up"/> |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/popup/succes.PNG" alt="Succes pop-up"/> |   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/popup/error.PNG" alt="Error pop-up"/> |
 
 
 ### User
@@ -212,11 +212,11 @@ My last step involved refactoring my code. Cutting out all unnecessary lines of 
 
 | Before  | After |
 |---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/refactor/router-ref1.PNG" alt="Screenshot my code before refactoring" />   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/refactor/router-ref2.PNG" alt="Screenshot my code after refactoring" /> |
+|   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/refactor/router-ref1.PNG" alt="Screenshot my code before refactoring" />   |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/refactor/router-ref2.PNG" alt="Screenshot my code after refactoring" /> |
 
 | Before  | After |
 |---|---|
-|   <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/refactor/fetch-ref1.PNG" alt="Screenshot my code before refactoring" />   |  <img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/refactor/fetch-ref2.PNG" alt="Screenshot my code after refactoring" /> |
+|   <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/refactor/fetch-ref1.PNG" alt="Screenshot my code before refactoring" />   |  <img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/refactor/fetch-ref2.PNG" alt="Screenshot my code after refactoring" /> |
 
 
 ## What didn't work out?

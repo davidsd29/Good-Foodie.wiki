@@ -7,7 +7,7 @@
 * [Functions](https://github.com/davidsd29/Good-Foodie/wiki/Functions)
 
 ## Process
-* [Journey](https://github.com/davidsd29/Goodie-Foodie/wiki/Process)
+* [Journey](https://github.com/davidsd29/Good-Foodie/wiki/Process)
 * [Requirement](https://github.com/davidsd29/Good-Foodie/wiki/Requirements)
 
 ## Code

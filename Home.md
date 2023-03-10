@@ -9,6 +9,6 @@ This project is about building a web application without frameworks or unnecessa
 My app is called Goodie-Foodie. Goodie-Foodie helps you make better food choices. Just as quickly when you're shopping or when you want to create a comprehensive and detailed diet plan at home. The Goodie-Foodie is based on "Open Food Facts," a product database about food by everyone and for everyone.
 It's an open-source API that I can then pull information from but also put it back.
 
-In my wiki you can see the process and read through the functions and interactions. Or you can quickly click the [link](https://davidsd29.github.io/Goodie-Foodie/index.html) and go check it out!
+In my wiki you can see the process and read through the functions and interactions. Or you can quickly click the [link](https://davidsd29.github.io/Good-Foodie/index.html) and go check it out!
 
-<img src="https://github.com/davidsd29/Goodie-Foodie/blob/main/img/wiki/robo-gif.gif" alt="Robot Gif"/>
+<img src="https://github.com/davidsd29/Good-Foodie/blob/main/img/wiki/robo-gif.gif" alt="Robot Gif"/>

@@ -1,1 +1,1 @@
-Wiki Web App From Scratch | Goodie-Foodie | David Dankwah | Frontend Developer |
+Wiki Web App From Scratch | Good-Foodie | David Dankwah | Frontend Developer |
